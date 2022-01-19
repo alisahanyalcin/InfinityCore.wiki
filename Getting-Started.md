@@ -10,9 +10,16 @@ or run the following command directly:
 git clone https://github.com/alisahanyalcin/InfinityCore.git
 cd InfinityCore
 composer install
-````
+`````
+
+# Configuration
+
+if you want to change base url or environment or change app path etc. you can edit `application/config/AppConfig.php`
+<br>
+if you want to use the database connection you have to edit to dbConfig in `application/config/DBConfig.php`
 
 # Quick Usage
+
 ````php
 <?php
 require __DIR__ . '/vendor/autoload.php';
